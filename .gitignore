@@ -1,0 +1,12 @@
+# Optional local media: keep these files out of GitHub
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
+assets/*.gif
+assets/*.webp
+assets/*.mp4
+assets/*.mov
+assets/*.webm
+
+.DS_Store
+Thumbs.db

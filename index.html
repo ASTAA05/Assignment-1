@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 1 | HTML and CSS Basics</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-white">
+      <div class="container-fluid page-width">
+        <a class="navbar-brand d-flex align-items-center gap-3" href="#" aria-label="Home">
+          <span class="brand-mark">A</span>
+          <span class="brand-name">Ashtha Chaudhary</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="#unordered">Unordered List</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ordered">Content 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="#description">Content 3</a></li>
+            <li class="nav-item"><a class="nav-link" href="#table-section">Content 4</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-rule"></div>
+    <div class="container-fluid page-width">
+      <div class="row g-0 content-row">
+        <section class="col-lg-6 form-panel" aria-labelledby="form-heading">
+          <h1 id="form-heading" class="section-heading text-center">Enter details</h1>
+          <form id="detailsForm" class="details-form">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name:</label>
+              <input id="name" name="name" type="text" class="form-control" placeholder="your name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email:</label>
+              <input id="email" name="email" type="email" class="form-control" placeholder="yourmail@gmail.com" required>
+            </div>
+            <div class="mb-4">
+              <label for="password" class="form-label">Password:</label>
+              <input id="password" name="password" type="password" class="form-control" placeholder="**************" required>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn submit-btn">Submit</button>
+            </div>
+            <p id="formMessage" class="form-message text-center mt-3" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="col-lg-6 information-panel" aria-label="HTML list and table examples">
+          <div class="row g-4">
+            <article class="col-md-6" id="ordered">
+              <h2 class="section-heading">Ordered List</h2>
+              <ol type="i" class="content-list">
+                <li>Content 1</li>
+                <li>Content 2</li>
+                <li>Content 3</li>
+                <li>Content 4</li>
+              </ol>
+            </article>
+            <article class="col-md-6" id="description">
+              <h2 class="section-heading">Description List</h2>
+              <dl class="description-list">
+                <div><dt>Name:</dt><dd>Ashtha Chaudhary</dd></div>
+                <div><dt>Post:</dt><dd>Computer Engineering Student</dd></div>
+              </dl>
+            </article>
+          </div>
+
+
+          <section id="table-section" aria-labelledby="table-heading">
+            <h2 id="table-heading" class="table-title">Table</h2>
+            <div class="table-responsive">
+              <table class="table table-bordered example-table text-center align-middle mb-0">
+                <thead><tr><th scope="col">Header 1</th><th scope="col">Header 2</th></tr></thead>
+                <tbody>
+                  <tr><td>Row 1, cell 1</td><td>Row 1, cell 2</td></tr>
+                  <tr><td>Row 2, cell 1</td><td>Row 2, cell 2</td></tr>
+                </tbody>
+                <tfoot><tr><td>Footer 1</td><td>Footer 2</td></tr></tfoot>
+              </table>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+
+    <div class="section-rule"></div>
+    <section class="box-model-section text-center" aria-labelledby="box-model-heading">
+      <h2 id="box-model-heading">CSS box model</h2>
+      <div class="box-model-demo" aria-label="Illustration of margin, border, padding and content">
+        <div class="margin-layer"><span>Margin</span>
+          <div class="border-layer"><span>Border</span>
+            <div class="padding-layer"><span>Padding</span>
+              <div class="content-layer">Content</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional media examples: add your own files in assets/ and move these tags
+         outside the template if you want them displayed on the webpage. -->
+    <template id="optional-media">
+      <img src="assets/sample-image.jpg" alt="Optional sample image">
+      <video controls>
+        <source src="assets/sample-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </template>
+  </main>
+
+  <footer class="text-center py-3">
+    <p class="mb-0">Assignment 1 · HTML5 and Bootstrap · Ashtha Chaudhary</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
